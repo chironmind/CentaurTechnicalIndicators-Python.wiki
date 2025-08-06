@@ -19,29 +19,26 @@ PyTechnicalIndicators is a high-performance Python package that brings the battl
 - **Research & Backtesting** - Test hypotheses on historical data efficiently
 - **Real-time Applications** - Process live market data without performance bottlenecks
 
-## 🚀 Quick Navigation
+## Quick Navigation
 
 ### Getting Started
 - **[Installation Guide](Installation)** - Set up PyTechnicalIndicators
 - **[Quick Start Tutorial](Quick-Start)** - Your first indicators
-- **[Basic Examples](Basic-Examples)** - Common use cases and patterns
 
 ### Core Documentation
 - **[Complete Indicators List](Indicators-List)** - Browse all 60+ available indicators
 - **[API Reference](API-Reference)** - Detailed function documentation
-- **[Function Patterns](Function-Patterns)** - Understanding `bulk` vs `single` functions
 
 ### Advanced Topics
-- **[Performance Guide](Performance-Guide)** - Optimization tips and benchmarks
-- **[Custom Indicators](Custom-Indicators)** - Build your own technical indicators
-- **[Integration Examples](Integration-Examples)** - Use with pandas, NumPy, and more
+- **[Tutorials](https://github.com/chironmind/PyTechnicalIndicators_Tutorials)** - Details of wha's here
+- **[How-To Guides](https://github.com/chironmind/PyTechnicalIndicators-How-To-guides)** - Details of what's here
+- **[Benchmarks](https://github.com/chironmind/PyTechnicalIndicators-Benchmarks)** - See how fast PyTechnicalIndicators can run
 
 ### Community & Development
-- **[Contributing Guide](Contributing)** - Help improve the project
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
-- **[Release Notes](Release-Notes)** - What's new in each version
+- **[Contributing Guide](https://github.com/chironmind/PyTechnicalIndicators/blob/main/CONTRIBUTING.md)** - Help improve the project
+- **[Release Notes](https://github.com/chironmind/PyTechnicalIndicators/blob/main/CHANGELOG.md)** - What's new in each version
 
-## ⚡ Why Choose PyTechnicalIndicators?
+## Why Choose PyTechnicalIndicators?
 
 | Feature | Benefit |
 |---------|---------|
@@ -52,7 +49,7 @@ PyTechnicalIndicators is a high-performance Python package that brings the battl
 | **🔒 Battle-Tested** | Built on proven RustTI foundation |
 | **📈 Production-Ready** | Ready to be Used in live trading systems |
 
-## 🔥 Quick Example
+## Quick Example
 
 Get started in seconds with this simple moving average calculation:
 
@@ -73,36 +70,36 @@ print(f"Rolling MA: {rolling_ma}")
 # Output: Rolling MA: [100.396, 100.456, 100.366]
 ```
 
-## 📊 Indicator Categories
+## Indicator Categories
 
 PyTechnicalIndicators organizes indicators into logical modules:
 
-### 📈 **Trend Analysis**
+### **Trend Analysis**
 - Moving Averages (Simple, EMA, Smoothed)
 - Aroon Oscillator, Parabolic SAR, TSI
 - **[View All Trend Indicators →](Trend-Indicators)**
 
-### ⚡ **Momentum Indicators**  
+### **Momentum Indicators**  
 - RSI, MACD, Stochastic Oscillator
 - Williams %R, ROC, Money Flow Index
 - **[View All Momentum Indicators →](Momentum-Indicators)**
 
-### 📊 **Volatility Measures**
+### **Volatility Measures**
 - Bollinger Bands, ATR, True Range
 - Ulcer Index, Volatility System
 - **[View All Volatility Indicators →](Volatility-Indicators)**
 
-### 🕯️ **Candle Pattern Analysis**
+### **Candle Pattern Analysis**
 - Ichimoku Cloud, Donchian Channels
 - Keltner Channels, Supertrend
 - **[View All Candle Indicators →](Candle-Indicators)**
 
-### 💪 **Strength & Volume**
+### **Strength & Volume**
 - Accumulation/Distribution, OBV
 - PVI, NVI, RVI, Chaikin Oscillator
 - **[View All Strength Indicators →](Strength-Indicators)**
 
-## 🎯 Function Design Patterns
+## Function Design Patterns
 
 PyTechnicalIndicators uses a consistent, intuitive design:
 
@@ -125,7 +122,7 @@ rsi_single = pti.momentum_indicators.single.relative_strength_index(prices, "sim
 rsi_bulk = pti.momentum_indicators.bulk.relative_strength_index(prices, "simple", period=14)  # Returns: [30.0, 28.0, ... 86.0]
 ```
 
-## 🏆 Performance Highlights
+## Performance Highlights
 
 - **Microsecond Execution**: Most indicators complete in under TBD
 - **Memory Efficient**: Rust backend minimizes Python overhead
@@ -134,14 +131,9 @@ rsi_bulk = pti.momentum_indicators.bulk.relative_strength_index(prices, "simple"
 
 *Detailed benchmarks available in [PyTechnicalIndicators-Benchmarks](https://github.com/chironmind/PyTechnicalIndicators-Benchmarks)*
 
-## 📚 Learning Resources
+## Learning Resources
 
-### Python Integration
-- [Working with Pandas](Pandas-Integration) - DataFrames and Series
-- [NumPy Compatibility](NumPy-Integration) - Array operations
-- [Plotting with Matplotlib](Plotting-Guide) - Visualize your analysis
-
-## 🤝 Community & Support
+## Community & Support
 
 ### Get Help
 - 💬 [GitHub Discussions](https://github.com/chironmind/PyTechnicalIndicators/discussions) - Ask questions, share ideas
@@ -149,7 +141,7 @@ rsi_bulk = pti.momentum_indicators.bulk.relative_strength_index(prices, "simple"
 - 📖 **[FAQ](FAQ)** - Common questions answered
 
 ### Contribute
-- 🔧 [Contributing Guidelines](Contributing) - Help improve the project
+- 🔧 [Contributing Guidelines](https://github.com/chironmind/PyTechnicalIndicators/blob/main/CONTRIBUTING.md) - Help improve the project
 - 🎯 [Good First Issues](https://github.com/chironmind/PyTechnicalIndicators/labels/good%20first%20issue) - Start contributing
 - 🌟 [Showcase](https://github.com/chironmind/PyTechnicalIndicators/discussions/categories/show-and-tell) - Share your projects
 
@@ -157,7 +149,6 @@ rsi_bulk = pti.momentum_indicators.bulk.relative_strength_index(prices, "simple"
 
 1. **[Install PyTechnicalIndicators →](Installation)**
 2. **[Follow the Quick Start Guide →](Quick-Start)**
-3. **[Explore Example Projects →](Examples)**
 
 ---
 
