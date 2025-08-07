@@ -152,4 +152,16 @@ rsi_bulk = pti.momentum_indicators.bulk.relative_strength_index(prices, "simple"
 
 ---
 
+## More Documentation
+
+This repository is part of a structured documentation suite:
+
+- 📕 **Tutorials:** — [See here](https://github.com/ChironMind/PyTechnicalIndicators_Tutorials)
+- 📘 **How-To Guides:** — [See here](https://github.com/ChironMind/PyTechnicalIndicators-How-To-guides)
+- ⏱️ **Benchmarks:** — [See here](https://github.com/ChironMind/PyTechnicalIndicators-Benchmarks)
+- 📙 **Explanations:** — Coming soon
+- 📗 **Reference:** — Here!
+
+---
+
 *Welcome to PyTechnicalIndicators — where Python meets Rust-powered performance for professional technical analysis.*
